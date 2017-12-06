@@ -1,5 +1,3 @@
-# Modules
-
 ### Introduction
 Modules, in terms of this selfbot, are another name for commands. They are placed in the `modules` folder.
 
