@@ -1,15 +1,17 @@
-# Selfbit
-A Discord selfbot written in Node.js.
+# Running
 
+### REQUIREMENTS
+* [Node.js](http://nodejs.org)
+* a text editor like [Notepad++ (if you're on Windows)](http://notepad-plus-plus.org) or [Atom](http://atom.io)
+***
 
-## Running
-First, grab [Node.js](http://nodejs.org). Then, run the Command Prompt (Windows) or Terminal (Mac/Linux), or even [Termux](https://play.google.com/store/apps/details?id=com.termux) (Android). Then, you'll want to `cd` into the directory where you placed Selfbit. When you have done that, run `npm install`. Let it finish installing, then open Discord.
+### INSTRUCTIONS
+1. Head to the [Node.js](http://nodejs.org) homepage and download & install the latest version.
+2. Extract the selfbit folder anywhere, like your desktop. Open a command prompt or terminal and `cd` to the selfbit folder.
+3. In the file explorer, open the `config` folder and open `config.json (example)` in your text editor. 
+4. Edit the file to use your account token (you can grab this from a computer running the Discord client) and the selfbot prefix. After you are finished making changes, save the file as `config.json`.
+5. In the command prompt, run `npm install` so it can install the packages required to run selfbit.
 
+When finished with all these steps, run either `run.bat` (Windows) or `run.sh` (Mac/Linux). If all goes well, your command prompt should look like this:
 
-In Discord, open User Settings, Appearance, and toggle on Developer Mode. In your file browser, open the Selfbit folder, and open `auth.json (example)` in a text editor (Most preferrably [Atom](http://atom.io)). Go back to Discord, right click your avatar, click Copy ID, go back to your text editor, and replace client id with what you copied.
-
-
-Go back to Discord, and hit CTRL+SHIFT+I (Windows) or CMD+OPT+I (Mac), which will open up the Developer Tools. Click Application, the Discord URL, and click Local Storage. Scroll down until you find token, copy it's string, go back to the text editor, and replace client token with what you copied. **IMPORTANT: DON'T GIVE YOUR TOKEN OUT TO ANYONE. SOMEONE COULD ACCESS YOUR ACCOUNT WITH THE DISCORD API IF THEY HAVE YOUR TOKEN** 
-
-
-After you have supplied the client ID and token, save the file as `auth.json`. Go back to the Command Prompt/Terminal/Termux, and run `node selfbit.js`. If the selfbot successfully logged in, a message in the command prompt will say "Logged in as username#discriminator!"
+![successful run](https://i.imgur.com/B0kyKAh.png)
