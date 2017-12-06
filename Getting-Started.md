@@ -1,4 +1,3 @@
-# Getting Started
 **NOTE:** This document assumes you are running the 2.0.0-dev version of selfbit. The older document for the legacy 1.0.0 version can be found [here.](./Getting-Started-(legacy))
 ### REQUIREMENTS
 * [Node.js](http://nodejs.org)
