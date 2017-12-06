@@ -16,7 +16,7 @@ To create a module, you must first create its .js file, then follow the structur
 
 ```js
 //node modules; add variables if needed
-var Discord = require("discord.js"); //recommended if you're gonna be doing things like rich embeds
+var Discord = require("discord.js"); //recommended if using stuff like rich embeds
 var blah = require("blah");
 
 //functions; create if needed
