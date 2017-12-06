@@ -7,4 +7,4 @@ Selfbit is built off [Woofie-Woof's Yoshi-Bot](https://github.com/Woofie-Woof/Yo
 October 9th, 2017.
 
 ## Running
-If you're interested in running the selfbot, [head here](/wiki/Getting-Started).
+If you're interested in running the selfbot, [head here](./wiki/Getting-Started).
