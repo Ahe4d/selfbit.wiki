@@ -1,4 +1,4 @@
-# Running
+# Getting Started
 
 ### REQUIREMENTS
 * [Node.js](http://nodejs.org)
