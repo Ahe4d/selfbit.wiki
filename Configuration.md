@@ -1,5 +1,3 @@
-# Configuration
-
 The `config.json` defines several settings for the selfbot, such as the client token (for logging into the Discord API) and the selfbot prefix (for "talking" to the selfbot)
 
 The structure for `config.json` is as follows:
