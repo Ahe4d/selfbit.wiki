@@ -1,4 +1,4 @@
-**NOTE:** This document assumes you are running the [2.0.0-dev version](../tree/2.0.0-dev) of selfbit. The older document for the [1.0.0-legacy version](../tree/1.0.0-legacy) can be found [here.](./Getting-Started-(legacy))
+**NOTE:** This document assumes you are running the [2.0.0-dev version](../tree/2.0.0-dev) of selfbit. The older document for the [1.0.0-legacy version](../tree/1.0.0-legacy) can be found [here](./Getting-Started-(legacy)).
 ***
 ### REQUIREMENTS
 * [Node.js](https://nodejs.org)
